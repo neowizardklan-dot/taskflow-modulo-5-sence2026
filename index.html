@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow: Gestor de Tareas</title>
+    <!-- Vinculamos una hoja de estilos básica para que se vea bien -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>TaskFlow: Gestor de Tareas</h1>
+
+      <!-- Formulario para agregar tareas -->
+      <form id="formulario">
+        <input type="text" id="tarea-input" placeholder="Agregar nueva tarea..." required />
+        <button type="submit" id="btn-agregar">Agregar</button>
+      </form>
+
+      <!-- Contenedor para notificaciones asíncronas -->
+      <div id="notificacion" class="oculto"></div>
+
+      <!-- Lista de tareas -->
+      <ul id="lista-tareas"></ul>
+
+      <!-- Botón extra para probar la llamada a la API -->
+      <button id="btn-api" class="btn-secundario">Cargar Tareas de Prueba (API)</button>
+    </div>
+
+    <!-- Vinculamos el script -->
+    <script src="script.js"></script>
+  </body>
+</html>
